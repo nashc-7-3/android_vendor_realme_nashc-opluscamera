@@ -1,0 +1,409 @@
+//
+// Standalone OplusCamera port for Realme 8 (nashc / RMX3085)
+//
+
+android_app_import {
+    name: "OplusCamera",
+    apk: "app/OplusCamera/OplusCamera.apk",
+    presigned: true,
+    preprocessed: true,
+    product_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    optional_uses_libs: [
+        "org.apache.http.legacy",
+        "com.oplus.camera.unit.sdk",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libAPSClient-cmd-jni",
+    stem: "libAPSClient-cmd-jni",
+    owner: "realme",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    compile_multilib: "64",
+    target: {
+        android_arm64: {
+            srcs: ["product/lib64/libAPSClient-cmd-jni.so"],
+        },
+    },
+    product_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libAPSClient-jni",
+    stem: "libAPSClient-jni",
+    owner: "realme",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    compile_multilib: "64",
+    target: {
+        android_arm64: {
+            srcs: ["product/lib64/libAPSClient-jni.so"],
+        },
+    },
+    product_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libAncFilter_jni",
+    stem: "libAncFilter_jni",
+    owner: "realme",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    compile_multilib: "64",
+    target: {
+        android_arm64: {
+            srcs: ["product/lib64/libAncFilter_jni.so"],
+        },
+    },
+    product_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libAncHumBokeh-jni",
+    stem: "libAncHumBokeh-jni",
+    owner: "realme",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    compile_multilib: "64",
+    target: {
+        android_arm64: {
+            srcs: ["product/lib64/libAncHumBokeh-jni.so"],
+        },
+    },
+    product_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libAncHumanDoubleExposure-jni",
+    stem: "libAncHumanDoubleExposure-jni",
+    owner: "realme",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    compile_multilib: "64",
+    target: {
+        android_arm64: {
+            srcs: ["product/lib64/libAncHumanDoubleExposure-jni.so"],
+        },
+    },
+    product_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libAncHumanRetain-jni_v2",
+    stem: "libAncHumanRetain-jni_v2",
+    owner: "realme",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    compile_multilib: "64",
+    target: {
+        android_arm64: {
+            srcs: ["product/lib64/libAncHumanRetain-jni_v2.so"],
+        },
+    },
+    product_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libAncHumanSegFigureFusion-jni",
+    stem: "libAncHumanSegFigureFusion-jni",
+    owner: "realme",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    compile_multilib: "64",
+    target: {
+        android_arm64: {
+            srcs: ["product/lib64/libAncHumanSegFigureFusion-jni.so"],
+        },
+    },
+    product_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libAncHumanVideo-jni",
+    stem: "libAncHumanVideo-jni",
+    owner: "realme",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    compile_multilib: "64",
+    target: {
+        android_arm64: {
+            srcs: ["product/lib64/libAncHumanVideo-jni.so"],
+        },
+    },
+    product_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libApsFaceBeautyPreviewProductJni",
+    stem: "libApsFaceBeautyPreviewProductJni",
+    owner: "realme",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    compile_multilib: "64",
+    target: {
+        android_arm64: {
+            srcs: ["product/lib64/libApsFaceBeautyPreviewProductJni.so"],
+        },
+    },
+    product_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libFileExtender-jni",
+    stem: "libFileExtender-jni",
+    owner: "realme",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    compile_multilib: "64",
+    target: {
+        android_arm64: {
+            srcs: ["product/lib64/libFileExtender-jni.so"],
+        },
+    },
+    product_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libOplusBlurPreviewJNI",
+    stem: "libOplusBlurPreviewJNI",
+    owner: "realme",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    compile_multilib: "64",
+    target: {
+        android_arm64: {
+            srcs: ["product/lib64/libOplusBlurPreviewJNI.so"],
+        },
+    },
+    product_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libSuperTextWrapper",
+    stem: "libSuperTextWrapper",
+    owner: "realme",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    compile_multilib: "64",
+    target: {
+        android_arm64: {
+            srcs: ["product/lib64/libSuperTextWrapper.so"],
+        },
+    },
+    product_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libXDocProcessSDK-jni",
+    stem: "libXDocProcessSDK-jni",
+    owner: "realme",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    compile_multilib: "64",
+    target: {
+        android_arm64: {
+            srcs: ["product/lib64/libXDocProcessSDK-jni.so"],
+        },
+    },
+    product_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libXDocProcessSDK",
+    stem: "libXDocProcessSDK",
+    owner: "realme",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    compile_multilib: "64",
+    target: {
+        android_arm64: {
+            srcs: ["product/lib64/libXDocProcessSDK.so"],
+        },
+    },
+    product_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libYTCommon",
+    stem: "libYTCommon",
+    owner: "realme",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    compile_multilib: "64",
+    target: {
+        android_arm64: {
+            srcs: ["product/lib64/libYTCommon.so"],
+        },
+    },
+    product_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libextendfile",
+    stem: "libextendfile",
+    owner: "realme",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    compile_multilib: "64",
+    target: {
+        android_arm64: {
+            srcs: ["product/lib64/libextendfile.so"],
+        },
+    },
+    product_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libjnisingleblur_api",
+    stem: "libjnisingleblur_api",
+    owner: "realme",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    compile_multilib: "64",
+    target: {
+        android_arm64: {
+            srcs: ["product/lib64/libjnisingleblur_api.so"],
+        },
+    },
+    product_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libjnistblur_api",
+    stem: "libjnistblur_api",
+    owner: "realme",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    compile_multilib: "64",
+    target: {
+        android_arm64: {
+            srcs: ["product/lib64/libjnistblur_api.so"],
+        },
+    },
+    product_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libmpbase.opluscam",
+    stem: "libmpbase",
+    owner: "realme",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    compile_multilib: "64",
+    target: {
+        android_arm64: {
+            srcs: ["product/lib64/libmpbase.so"],
+        },
+    },
+    product_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libsingle_camera_bokeh_native",
+    stem: "libsingle_camera_bokeh_native",
+    owner: "realme",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    compile_multilib: "64",
+    target: {
+        android_arm64: {
+            srcs: ["product/lib64/libsingle_camera_bokeh_native.so"],
+        },
+    },
+    product_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libAlgoProcess",
+    stem: "libAlgoProcess",
+    owner: "realme",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    compile_multilib: "64",
+    target: {
+        android_arm64: {
+            srcs: ["odm/lib64/libAlgoProcess.so"],
+        },
+    },
+    device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libapsexif",
+    stem: "libapsexif",
+    owner: "realme",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    compile_multilib: "64",
+    target: {
+        android_arm64: {
+            srcs: ["odm/lib64/libapsexif.so"],
+        },
+    },
+    device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libapsjpeg",
+    stem: "libapsjpeg",
+    owner: "realme",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    compile_multilib: "64",
+    target: {
+        android_arm64: {
+            srcs: ["odm/lib64/libapsjpeg.so"],
+        },
+    },
+    device_specific: true,
+}
